@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Todo List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Todo List</h1>
+        </header>
+
+        <div class="input-section">
+            <form id="add-task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="新しいタスクを入力..."
+                    maxlength="500"
+                    autocomplete="off"
+                >
+                <button type="submit" class="add-btn">追加</button>
+            </form>
+            <div id="error-message" class="error-message"></div>
+        </div>
+
+        <div id="task-list" class="task-list"></div>
+
+        <footer>
+            <div class="stats">
+                <span id="total-tasks">0</span> 件のタスク
+                (<span id="completed-tasks">0</span> 完了)
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
